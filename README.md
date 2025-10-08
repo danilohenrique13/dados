@@ -240,4 +240,102 @@ Veja como elas aparecem no projeto:
 | **Objetivo** | Garantir segurança, coerência e precisão dos dados |
 | **Benefício** | Evita duplicidade, inconsistência e perda de informações |
 
+## 🧭 4. Referências e Materiais de Apoio
+
+Este artigo não seria possível sem a pesquisa e consulta dos materiais organizados abaixo.  
+Convido todos os leitores a se aprofundarem no mundo do **SQL** e expandirem ainda mais sua base de conhecimento.  
+**Aproveitem!**
+
+---
+
+### 🌐 **Sites e Documentações Oficiais**
+
+1. **[W3Schools – SQL Data Types](https://www.w3schools.com/sql/sql_datatypes.asp)**  
+   Explicações simples e exemplos dos principais tipos de dados em diferentes SGBDs (MySQL, SQL Server, PostgreSQL).
+
+2. **[Microsoft Learn – SQL Constraints and Data Integrity](https://learn.microsoft.com/en-us/sql/relational-databases)**  
+   Guia completo sobre integridade de dados, chaves primárias, estrangeiras e restrições.
+
+3. **[PostgreSQL Official Documentation – Data Types](https://www.postgresql.org/docs/current/datatype.html)**  
+   Detalha todos os tipos de dados disponíveis no PostgreSQL e suas características.
+
+4. **[MySQL Reference Manual – Data Types](https://dev.mysql.com/doc/refman/8.0/en/data-types.html)**  
+   Documentação oficial da Oracle sobre os tipos de dados suportados no MySQL.
+
+5. **[Khan Academy – Introdução a SQL](https://pt.khanacademy.org/computing/computer-programming/sql)**  
+   Curso gratuito e interativo que explica conceitos básicos de SQL, incluindo integridade e tipos de dados.
+
+---
+
+### 🎥 **Vídeos e Aulas Online**
+
+1. **[Curso em Vídeo – Banco de Dados e SQL (YouTube)](https://www.youtube.com/@CursoemVideo)**  
+   Série de vídeos em português que aborda desde os conceitos básicos de modelagem até integridade referencial.
+
+2. **[Alura – Modelagem de Banco de Dados: Entidades, Relacionamentos e Tipos](https://www.alura.com.br/)**  
+   Curso detalhado sobre modelagem e estruturação de dados em SQL.
+
+3. **[Hashtag Programação – Tipos de Dados e Chaves no SQL](https://www.youtube.com/@HashtagProgramacao)**  
+   Aula prática sobre criação de tabelas, definição de tipos de dados e aplicação de regras de integridade.
+
+---
+
+### 📚 **Livros Recomendados**
+
+1. **"Sistemas de Banco de Dados" – Elmasri & Navathe (7ª edição)**  
+   Um dos livros mais utilizados em cursos de Banco de Dados.  
+   Explica modelagem relacional, integridade e SQL em profundidade.
+
+![91isLlXTTEL](https://github.com/user-attachments/assets/ec853c03-8c36-4d84-8fc1-859bf8d9b100)
+
+
+2. **"Use a Cabeça! SQL" – Lynn Beighley & Michael Morrison**  
+   Ideal para iniciantes: apresenta conceitos de SQL com linguagem acessível e exemplos práticos.
+![71dUGrZiyyL _UF1000,1000_QL80_](https://github.com/user-attachments/assets/a7f53009-4b41-4804-9efd-adcf5c06db21)
+
+3. **"SQL – Guia Prático" – Anthony Molinaro**  
+   Aborda comandos SQL, tipos de dados, boas práticas e integridade referencial com foco em aplicação real.
+![5173dA82-CL _UF1000,1000_QL80_](https://github.com/user-attachments/assets/448b5583-cf03-4722-b9d0-2a7d60d9554f)
+
+4. **"Database System Concepts" – Abraham Silberschatz, Henry Korth e S. Sudarshan**  
+   Livro clássico de referência para compreender fundamentos de integridade e estrutura de dados em sistemas relacionais.
+![51dC4E2S+qL _UF1000,1000_QL80_](https://github.com/user-attachments/assets/ec396983-404e-45af-bb52-f6cf44548a93)
+
+---
+
+## 🙌 Agradecimentos e Créditos
+
+Este material foi desenvolvido com dedicação e curiosidade acadêmica, buscando tornar o aprendizado de **SQL** mais acessível e compreensível a todos os estudantes e entusiastas da área de tecnologia.  
+Agradecemos a todos os professores, colegas e fontes de estudo que contribuíram para este trabalho.
+
+---
+
+### 👨‍💻 **Autores**
+
+**Danilo Henrique Basilio da Silva**  
+Graduando em **Análise e Desenvolvimento de Sistemas** pela **Faculdade SENAC**  
+🔗 [GitHub: danilohenrique23](https://github.com/danilohenrique23)
+
+**Guilherme Henrique Ferreira**  
+Graduando em **Análise e Desenvolvimento de Sistemas** pela **Faculdade SENAC**  
+🔗 [GitHub: guihenriquefer](https://github.com/guihenriquefer)
+
+---
+
+### 💼 **Projeto**
+**Artigo:** *Introdução à Linguagem SQL*
+
+---
+
+### 📅 **Data**
+**08 de Outubro de 2025**
+
+---
+
+### 🧠 **Agradecimento Especial**
+A todos os leitores que se dedicam a aprender e compartilhar conhecimento —  
+porque ensinar e aprender são duas faces do mesmo saber. 💡
+
+---
+
 
