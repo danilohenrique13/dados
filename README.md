@@ -1,3 +1,9 @@
+# Introdução a SQL - Do que se trata, tipos de dados e regras.
+
+Este artigo faz parte de uma atividade do 1º período do Curso de Análise e Desenvolvimento de Sistemas da **Faculdade SENAC** dentro da Disciplina de **Banco De Dados**, nele, exploraremos o mundo dos Dados e de como gerenciá-los no mundo digital, com enfâse na Linguagem **SQL**.
+
+
+
 # 📦 O que são dados?
 
 Antes de falar de estruturas e linguagens, precisamos entender a base: **dados**.
