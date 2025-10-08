@@ -96,7 +96,59 @@ Um sistema de biblioteca pode ter:
 
 E o SQL serve para **ligar essas tabelas** e **fazer perguntas ao banco de dados**, como:
 
-```sql
+```sql `
 SELECT nome, autor
 FROM livros
-WHERE categoria = 'Fantasia';
+WHERE categoria = 'Fantasia'; ```
+          
+Essa instrução pede ao banco:  
+> “Mostre o nome e o autor de todos os livros da categoria Fantasia.”
+
+---
+
+## ⚙️ Como o SQL funciona
+
+O **SQL** não é uma linguagem de programação comum — ele é uma **linguagem de consulta declarativa**.  
+Isso quer dizer que, com SQL, você **diz o que quer**, e o banco de dados **descobre como fazer**.
+
+Por exemplo:
+
+- Em **Python**, você escreveria passo a passo como percorrer uma lista e filtrar itens.  
+- Em **SQL**, você simplesmente diz:  
+  > “Quero todos os livros de Fantasia.”  
+  E o sistema faz o resto automaticamente.
+
+---
+
+## 🔍 Para que serve o SQL
+
+O **SQL** é usado para:
+
+- **Criar e organizar tabelas** → `CREATE TABLE`, `ALTER TABLE`  
+- **Inserir dados** → `INSERT INTO`  
+- **Consultar dados** → `SELECT`  
+- **Atualizar registros** → `UPDATE`  
+- **Excluir registros** → `DELETE`  
+- **Controlar acessos e permissões** → `GRANT`, `REVOKE`  
+
+> 💡 Em resumo: o **SQL** é a **ponte entre o usuário e o banco de dados**.
+
+---
+
+Agora que entendemos o que são **Dados**, como eles se **organizam em Estruturas** dentro do **Banco de Dados**  
+e sabemos como **extrair informações** desse banco usando **SQL**,  
+precisamos entender os **diferentes tipos de dados usados em SQL**.
+
+---
+
+## 🔹 1. Tipos de Dados em SQL
+
+Os **tipos de dados** determinam o formato e o tipo de valores que podem ser armazenados em cada coluna de uma tabela.  
+Eles são fundamentais para o **desempenho** e **integridade** do banco de dados.
+
+| **Categoria** | **Descrição** | **Exemplos de Tipos** | **Exemplo de Valor** | **Observações / Uso Comum** |
+|----------------|----------------|------------------------|----------------------|-----------------------------|
+| 🧮 **Numéricos** | Representam valores inteiros ou decimais. | `INT`, `FLOAT`, `DOUBLE`, `DECIMAL(p,s)` | `10`, `-5`, `3.14`, `12.50` | Usados em cálculos, quantidades e valores financeiros. |
+| 🔤 **Texto (String)** | Armazenam letras, números e símbolos. | `CHAR(n)`, `VARCHAR(n)`, `TEXT` | `'Maria'`, `'Rua A, 123'` | `CHAR` = tamanho fixo; `VARCHAR` = tamanho variável; `TEXT` = grandes blocos de texto. |
+| ⏰ **Data e Hora** | Representam informações de tempo. | `DATE`, `TIME`, `DATETIME`, `TIMESTAMP` | `2025-10-07`, `14:30:00`, `2025-10-07 14:30:00` | Usados para registrar datas de cadastro, horários e logs. |
+| 🧩 **Outros Tipos** | Variam conforme o SGBD (MySQL, PostgreSQL, SQL Server etc.) | `BOOLEAN`, `BLOB`, `JSON` | `TRUE`, *(imagem)*, `'{"nome": "Ana"}'` | Usados para valores lógicos, arquivos binários e dados estruturados (JSON). |
