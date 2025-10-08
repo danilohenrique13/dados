@@ -179,6 +179,9 @@ Com base no que vimos sobre **tipos de dados em SQL** e **regras de integridade*
 
 ## 🔹 1. Tipos de Dados Usados no Projeto
 
+![Projeto RH - Admissão e Demissão](./img/projetorh.jpeg)
+
+
 Cada atributo (coluna) do modelo possui um tipo de dado adequado à informação que ele armazena.  
 Veja abaixo os principais exemplos:
 
