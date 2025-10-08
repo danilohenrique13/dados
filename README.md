@@ -152,3 +152,91 @@ Eles são fundamentais para o **desempenho** e **integridade** do banco de dados
 | 🔤 **Texto (String)** | Armazenam letras, números e símbolos. | `CHAR(n)`, `VARCHAR(n)`, `TEXT` | `'Maria'`, `'Rua A, 123'` | `CHAR` = tamanho fixo; `VARCHAR` = tamanho variável; `TEXT` = grandes blocos de texto. |
 | ⏰ **Data e Hora** | Representam informações de tempo. | `DATE`, `TIME`, `DATETIME`, `TIMESTAMP` | `2025-10-07`, `14:30:00`, `2025-10-07 14:30:00` | Usados para registrar datas de cadastro, horários e logs. |
 | 🧩 **Outros Tipos** | Variam conforme o SGBD (MySQL, PostgreSQL, SQL Server etc.) | `BOOLEAN`, `BLOB`, `JSON` | `TRUE`, *(imagem)*, `'{"nome": "Ana"}'` | Usados para valores lógicos, arquivos binários e dados estruturados (JSON). |
+
+## 🔹 2. Regras de Integridade de Dados
+
+As **regras de integridade** mantêm os dados **corretos, coerentes e confiáveis** dentro do banco,  
+mesmo quando há várias tabelas relacionadas.
+
+| **Tipo de Integridade** | **Função** | **Como é Garantida** | **Exemplo Prático** | **Objetivo Principal** |
+|--------------------------|------------|----------------------|----------------------|------------------------|
+| 🆔 **Integridade da Entidade** | Garante que cada registro seja único. | `PRIMARY KEY` (chave primária) | Cada aluno tem um `id_aluno` exclusivo. | Evitar registros duplicados. |
+| 🔗 **Integridade Referencial** | Mantém a relação correta entre tabelas. | `FOREIGN KEY` (chave estrangeira) | O `id_curso` em “Alunos” deve existir na tabela “Cursos”. | Assegurar consistência entre dados relacionados. |
+| 🔒 **Integridade da Chave** | Impede que chaves tenham valores nulos ou repetidos. | Regras aplicadas sobre `PK` e `FK`. | Nenhum `id_aluno` pode estar vazio ou duplicado. | Garantir que cada vínculo entre tabelas seja válido. |
+
+
+
+
+# 🧩 Projeto: Sistema de RH – Admissões e Demissões
+
+
+
+Este modelo representa um **sistema de Recursos Humanos (RH)** que controla informações de funcionários, cargos, setores, admissões, demissões, salários e histórico de trabalho.
+
+Com base no que vimos sobre **tipos de dados em SQL** e **regras de integridade**, podemos identificar claramente como esses conceitos foram aplicados neste projeto.
+
+---
+
+## 🔹 1. Tipos de Dados Usados no Projeto
+
+Cada atributo (coluna) do modelo possui um tipo de dado adequado à informação que ele armazena.  
+Veja abaixo os principais exemplos:
+
+| **Categoria** | **Atributos no Projeto** | **Exemplo de Tipo SQL** | **Exemplo de Valor** | **Uso / Justificativa** |
+|----------------|--------------------------|--------------------------|----------------------|--------------------------|
+| 🧮 **Numéricos (inteiros)** | `id_funcionario`, `id_cargo`, `id_admissao`, `id_demissao`, `id_setor`, `id_admin`, `id_motivo`, `id_historico`, `id_salario` | `INT` | `101`, `202`, `303` | Usados para identificar registros de forma única (chaves primárias e estrangeiras). |
+| 🔤 **Texto (String)** | `nome`, `cpf`, `email`, `telefone`, `endereco`, `descricao`, `competencias_chave`, `observacao`, `responsavel_setor`, `senha` | `VARCHAR(100)` ou `TEXT` | `'João Silva'`, `'Rua das Flores, 100'`, `'Analista de RH'` | Armazenam nomes, descrições e textos curtos. Campos longos usam `TEXT`. |
+| ⏰ **Data e Hora** | `data_nascimento`, `data_admissao`, `data_demissao`, `data_inicio`, `data_fim`, `data_cadastro` | `DATE` ou `DATETIME` | `2025-03-10`, `2025-03-10 09:00:00` | Armazenam informações temporais — entrada, saída, cadastros e histórico. |
+| 💰 **Numéricos decimais** | `salario_base`, `valor` | `DECIMAL(10,2)` | `4500.00` | Permitem cálculos financeiros precisos (evitam erros de arredondamento). |
+| 🧩 **Outros Tipos** | `genero`, `estado_civil` | `CHAR(1)` ou `VARCHAR(20)` | `'M'`, `'Solteiro'` | Campos curtos, com valores limitados ou pré-definidos. |
+
+---
+
+## 🔹 2. Regras de Integridade Aplicadas
+
+As **regras de integridade de dados** garantem que o banco de dados permaneça **correto, consistente e sem contradições**.  
+Veja como elas aparecem no projeto:
+
+| **Tipo de Integridade** | **Como aparece no modelo** | **Exemplo / Explicação** |
+|--------------------------|----------------------------|---------------------------|
+| 🆔 **Integridade da Entidade** | Cada tabela tem um campo `id_...` como **PRIMARY KEY (PK)**. | `id_funcionario`, `id_cargo`, `id_setor`, etc. garantem que cada registro seja único. |
+| 🔗 **Integridade Referencial** | Uso de **FOREIGN KEY (FK)** conectando tabelas. | `id_funcionario` em **Admissão**, **Demissão**, **Salários** e **Histórico de Trabalho** garante que só existam registros se o funcionário estiver cadastrado. |
+| 🔒 **Integridade da Chave** | Chaves primárias não aceitam valores nulos ou duplicados. | Dois funcionários não podem ter o mesmo `id_funcionario`. |
+| 🧩 **Integridade de Domínio** | Cada coluna aceita apenas o tipo de dado definido. | `data_nascimento` aceita apenas datas, `salario_base` aceita apenas números decimais, etc. |
+| ⚖️ **Integridade de Negócio (ou Regras de Negócio)** | Mantém a lógica do RH. | Exemplo: não pode haver uma demissão sem admissão anterior; um salário precisa estar vinculado a um funcionário ativo. |
+
+---
+
+## 🔹 3. Conexões entre as Tabelas
+
+| **Relação** | **Tipo** | **Descrição Prática** |
+|--------------|-----------|-----------------------|
+| **Funcionários – Cargos** | 1:N | Um cargo pode ter vários funcionários, mas cada funcionário ocupa apenas um cargo. |
+| **Funcionários – Setor** | 1:N | Um setor possui vários funcionários, mas cada funcionário pertence a um único setor. |
+| **Funcionários – Admissões / Demissões** | 1:N | Cada funcionário pode ter várias admissões e demissões ao longo do tempo. |
+| **Funcionários – Salários** | 1:N | Cada funcionário pode ter diferentes registros salariais (histórico de aumentos). |
+| **Motivo_Demissão – Demissão** | 1:N | Um motivo pode estar associado a várias demissões. |
+| **Administradores – Admissão/Demissão** | 1:N | Um administrador pode registrar várias admissões e demissões. |
+
+---
+
+## 🔹 4. Tipos de Dados e Integridade no Contexto do Projeto
+
+- Os **tipos de dados** foram escolhidos para **garantir compatibilidade e precisão** (ex: `DECIMAL` para salários, `DATE` para admissões).  
+- As **regras de integridade** asseguram que **não existam dados órfãos ou inconsistentes** (ex: uma demissão sem funcionário).  
+- As **chaves primárias e estrangeiras** criam o **relacionamento entre as tabelas**, mantendo a coesão dos dados.  
+- O uso de **VARCHAR** e **TEXT** permite **flexibilidade** nas informações textuais.  
+- Datas e valores numéricos garantem **histórico e cálculos confiáveis**.
+
+---
+
+## 🧠 **Resumo Visual**
+
+| **Conceito** | **Aplicação no Projeto RH** |
+|---------------|-----------------------------|
+| **Tipos de Dados** | `INT`, `VARCHAR`, `DATE`, `DECIMAL`, `TEXT`, `CHAR` |
+| **Regras de Integridade** | `PK`, `FK`, `NOT NULL`, relacionamentos `1:N` |
+| **Objetivo** | Garantir segurança, coerência e precisão dos dados |
+| **Benefício** | Evita duplicidade, inconsistência e perda de informações |
+
+
