@@ -176,10 +176,12 @@ Este modelo representa um **sistema de Recursos Humanos (RH)** que controla info
 Com base no que vimos sobre **tipos de dados em SQL** e **regras de integridade**, podemos identificar claramente como esses conceitos foram aplicados neste projeto.
 
 ---
+![projetorh](https://github.com/user-attachments/assets/8c9a71ec-a4a7-43eb-ba67-c3f25c91622f)
 
 ## 🔹 1. Tipos de Dados Usados no Projeto
 
-![Projeto RH - Admissão e Demissão](./img/projetorh.jpeg)
+![projetorh](https://github.com/user-attachments/assets/8c9a71ec-a4a7-43eb-ba67-c3f25c91622f)
+
 
 
 Cada atributo (coluna) do modelo possui um tipo de dado adequado à informação que ele armazena.  
