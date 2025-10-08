@@ -1,64 +1,100 @@
-# 📦 Entendendo a Base: Dados, Estruturas e Bancos de Dados com SQL
+# 📦 O que são dados?
 
-## 📦 O que são Dados?
+Antes de falar de estruturas e linguagens, precisamos entender a base: **dados**.
 
-[cite_start]Antes de falar de estruturas e linguagens, precisamos entender a base: **dados**[cite: 2].
+**Dado** é qualquer informação bruta, ainda sem significado por si só — como números, letras, imagens ou sons.
 
-[cite_start]**Dado** é qualquer informação bruta, ainda sem significado por si só — como números, letras, imagens ou sons[cite: 3].
+Por exemplo, o número `"25"` isolado não quer dizer muita coisa.  
+Mas, quando dizemos **“25 anos”**, **“25 graus”** ou **“25 alunos”**, esse dado ganha **contexto** e vira **informação útil**.
 
-* [cite_start]Por exemplo, o número **"25"** isolado não quer dizer muita coisa[cite: 4].
-* [cite_start]Mas, quando dizemos **“25 anos”**, **“25 graus”** ou **“25 alunos”**, esse dado ganha **contexto** e vira **informação útil**[cite: 4].
-
-[cite_start]No computador, tudo isso é transformado em **dados binários (0 e 1)**[cite: 5]. [cite_start]O computador não “vê” imagens — ele **interpreta números e padrões**[cite: 5].
+No computador, tudo isso é transformado em **dados binários (0 e 1)**.  
+Cada texto, imagem ou vídeo é convertido em uma **sequência de bits** que o processador entende.  
+Um **pixel** de uma imagem, por exemplo, é apenas um **conjunto de valores binários** representando a cor e o brilho daquele ponto da tela.  
+O computador não “vê” imagens — ele **interpreta números e padrões**, e a tela traduz esses números em **luz e cor**.
 
 ---
 
 ## 🧩 Estruturas de Dados
 
-[cite_start]As **estruturas de dados** são a resposta para como o computador organiza as informações de forma eficiente[cite: 7, 8].
+Agora que entendemos o que são dados, vem a pergunta:  
+**como o computador organiza tudo isso para funcionar rápido e de forma eficiente?**
 
-[cite_start]Elas são maneiras de **organizar, armazenar e manipular** informações dentro da memória do computador[cite: 9].
+É aí que entram as **estruturas de dados**.
 
-### 🔸 Estruturas Estáticas x Dinâmicas
+> Estruturas de dados são maneiras de **organizar, armazenar e manipular informações** dentro da memória do computador.
 
-| Tipo de Estrutura | Característica Principal | Uso Comum |
-| :--- | :--- | :--- |
-| **Estáticas** | [cite_start]Têm **tamanho fixo** (ex: vetores ou matrizes)[cite: 12]. | [cite_start]Usadas quando a quantidade de dados é conhecida de antemão (ex: tabela de meses do ano)[cite: 12]. |
-| **Dinâmicas** | [cite_start]Podem **crescer e diminuir** conforme o programa roda[cite: 13]. | [cite_start]Ideais quando a quantidade de dados muda constantemente (ex: mensagens novas chegando num chat)[cite: 13]. |
+Elas permitem que o programa **encontre, insira ou apague dados com rapidez**, dependendo da situação.
 
-### 🌱 Estruturas Dinâmicas e seus Usos Práticos
+---
 
-| Estrutura | O que faz | Exemplo real |
-| :--- | :--- | :--- |
-| Lista encadeada | Armazena dados ligados em sequência | [cite_start]Playlists de música, editores de texto [cite: 15] |
-| Pilha (Stack) | Último que entra é o primeiro que sai (**LIFO**) | [cite_start]“Desfazer” ações, histórico do navegador [cite: 15] |
-| Fila (Queue) | Primeiro que entra é o primeiro que sai (**FIFO**) | [cite_start]Fila de impressão, atendimento ao cliente [cite: 15] |
-| Árvore (Tree) | Organização hierárquica | [cite_start]Pastas do computador, menus, bancos de dados [cite: 15] |
-| Grafo (Graph) | Relações entre elementos | [cite_start]Redes sociais, GPS, recomendações [cite: 15] |
-| Tabela Hash | Acesso rápido por chave | [cite_start]Login de usuários, dicionários, cache da web [cite: 15] |
+### 🔸 Estruturas estáticas x dinâmicas
 
-[cite_start]Essas estruturas são usadas **em toda parte** — de redes sociais a sistemas bancários, passando por jogos, aplicativos e sites[cite: 16].
+- **Estruturas estáticas** têm **tamanho fixo**, como vetores ou matrizes.  
+  São usadas quando sabemos de antemão quantos dados existirão (exemplo: tabela de meses do ano).
+
+- **Estruturas dinâmicas** podem **crescer e diminuir** conforme o programa roda.  
+  São ideais quando a quantidade de dados muda constantemente — por exemplo, mensagens novas chegando num chat.
+
+---
+
+## 🌱 Estruturas dinâmicas e seus usos práticos
+
+| **Estrutura** | **O que faz** | **Exemplo real** |
+|----------------|----------------|------------------|
+| **Lista encadeada** | Armazena dados ligados em sequência. | Playlists de música, editores de texto. |
+| **Pilha (Stack)** | Último que entra é o primeiro que sai (LIFO). | “Desfazer” ações, histórico do navegador. |
+| **Fila (Queue)** | Primeiro que entra é o primeiro que sai (FIFO). | Fila de impressão, atendimento ao cliente. |
+| **Árvore (Tree)** | Organização hierárquica. | Pastas do computador, menus, bancos de dados. |
+| **Grafo (Graph)** | Relações entre elementos. | Redes sociais, GPS, recomendações. |
+| **Tabela Hash** | Acesso rápido por chave. | Login de usuários, dicionários, cache da web. |
+
+Essas estruturas são usadas em **toda parte** — de **redes sociais** a **sistemas bancários**, passando por **jogos, aplicativos e sites**.
+
+Mas… e onde esses dados ficam armazenados de verdade?  
+Como eles são **guardados e consultados** depois que o programa é fechado?
+
+A resposta está em outro grande protagonista: **o banco de dados**.
 
 ---
 
 ## 🗄️ Bancos de Dados e o SQL
 
-[cite_start]O **banco de dados** guarda as informações no armazenamento físico (HD ou SSD), mantendo-as salvas de forma **permanente**[cite: 20, 22].
+Agora que entendemos como os computadores **organizam dados na memória** usando estruturas como listas, pilhas e árvores, surge uma nova questão:  
+**onde essas informações ficam guardadas de forma permanente**, para não desaparecer quando o computador é desligado?
 
-* [cite_start]As estruturas de dados são como a mesa de trabalho, e o banco de dados é o arquivo permanente onde você guarda tudo[cite: 24, 25].
-* [cite_start]Bancos de dados não apenas armazenam, mas também permitem **relacionar** dados (ex: ligar um cliente a seus pedidos)[cite: 26].
+É aí que entram os **bancos de dados**.
 
-[cite_start]Para conversar com esses bancos, usamos o **SQL (Structured Query Language)**[cite: 27].
+Um **banco de dados** é como um **grande armário digital**, feito para **armazenar, organizar e encontrar informações com rapidez e segurança**.  
+Enquanto as **estruturas de dados** trabalham **dentro da memória do computador** (de forma temporária),  
+o **banco de dados** guarda tudo **no armazenamento físico** — como o **HD ou SSD** — mantendo as informações salvas para uso futuro.
 
-### 💡 O que é SQL?
+Pense assim:
+- As **estruturas de dados** são como a **mesa de trabalho**, onde você organiza papéis que está usando no momento.  
+- O **banco de dados** é o **arquivo permanente**, onde você guarda tudo quando termina, para poder acessar depois.
 
-[cite_start]**SQL** é uma linguagem usada para criar, organizar e consultar **bancos de dados relacionais**[cite: 29].
+Esses bancos não apenas armazenam dados, mas também **permitem relacioná-los** — por exemplo, ligar um cliente a seus pedidos, ou um aluno às matérias que cursa.  
+É essa capacidade de **conectar informações** que torna os bancos de dados tão poderosos e essenciais em praticamente todos os sistemas modernos.
 
-* [cite_start]O nome significa literalmente “Linguagem de Consulta Estruturada”[cite: 30].
-* [cite_start]Ela se baseia no **modelo relacional de dados** proposto por Edgar F. Codd, que armazena informações em tabelas interligadas[cite: 31].
+E para conversar com esses bancos de forma clara e organizada, usamos uma linguagem própria: o **SQL (Structured Query Language)**.  
+Ela serve para **consultar, adicionar, alterar e remover informações** armazenadas no banco, sendo o próximo passo natural após entender **como os dados são estruturados e organizados**.
 
-**Exemplo de Consulta SQL:**
-[cite_start]O SQL serve para ligar tabelas e fazer perguntas ao banco de dados, como[cite: 36]:
+---
+
+## 💡 O que é SQL?
+
+**SQL (Structured Query Language)** é uma linguagem usada para **criar, organizar e consultar bancos de dados relacionais**.  
+O nome significa literalmente *“Linguagem de Consulta Estruturada”*.
+
+Ela surgiu na década de **1970**, criada pela **IBM**, com base nos estudos de **Edgar F. Codd**, um cientista que propôs o **modelo relacional de dados** —  
+uma forma de armazenar informações em **tabelas interligadas**, como **planilhas que se relacionam entre si**.
+
+**Exemplo simples:**  
+Um sistema de biblioteca pode ter:
+- Uma tabela **Livros**
+- Uma tabela **Autores**
+- Uma tabela **Empréstimos**
+
+E o SQL serve para **ligar essas tabelas** e **fazer perguntas ao banco de dados**, como:
 
 ```sql
 SELECT nome, autor
