@@ -346,10 +346,16 @@ Agradecemos a todos os professores, colegas e fontes de estudo que contribuíram
 ---
 
 ### 👨‍💻 **Autores**
+![WhatsApp Image 2025-10-08 at 22 26 25](https://github.com/user-attachments/assets/3416d277-1fd7-45a5-903b-69342eb9944d)
+
+
 
 **Danilo Henrique Basilio da Silva**  
 Graduando em **Análise e Desenvolvimento de Sistemas** pela **Faculdade SENAC**  
 🔗 [GitHub: danilohenrique23](https://github.com/danilohenrique23)
+![WhatsApp Image 2025-10-08 at 22 21 19](https://github.com/user-attachments/assets/2ed8aaba-ab4f-4ce4-aefb-eddedd134428)
+
+
 
 **Guilherme Henrique Ferreira**  
 Graduando em **Análise e Desenvolvimento de Sistemas** pela **Faculdade SENAC**  
