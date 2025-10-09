@@ -2,6 +2,9 @@
 
 Este artigo apresenta os fundamentos da linguagem SQL, explorando tipos de dados e regras de integridade em bancos de dados relacionais. Desenvolvido como atividade acadêmica do **Curso de Análise e Desenvolvimento de Sistemas da Faculdade SENAC**.
 
+![images_9353691196_bf0353ae89496-O-que-e-SQL-Server](https://github.com/user-attachments/assets/6ab46264-730e-41a0-bd64-e0efd164ee7d)
+
+
 # Índice
 
 - [📦 O que são dados?](#-o-que-são-dados)
@@ -16,6 +19,10 @@ Este artigo apresenta os fundamentos da linguagem SQL, explorando tipos de dados
 ---
 
 # 📦 O que são dados?
+
+<img width="512" height="512" alt="17193728" src="https://github.com/user-attachments/assets/420b4a6d-19ce-4539-9f27-5ad4b9795cff" />
+
+
 
 Antes de falar de estruturas e linguagens, precisamos entender a base: **dados**.
 
@@ -32,6 +39,8 @@ O computador não “vê” imagens — ele **interpreta números e padrões**, 
 ---
 
 ## 🧩 Estruturas de Dados
+
+<img width="300" height="168" alt="images" src="https://github.com/user-attachments/assets/f500e936-ed08-4fe1-a3a5-1873c987bac0" />
 
 Agora que entendemos o que são dados, vem a pergunta:  
 **como o computador organiza tudo isso para funcionar rápido e de forma eficiente?**
@@ -76,6 +85,9 @@ A resposta está em outro grande protagonista: **o banco de dados**.
 
 ## 🗄️ Bancos de Dados e o SQL
 
+![360_F_568432405_XFcMG3gOylx7gUjwKBXtbzQcFBiACIY0](https://github.com/user-attachments/assets/b2a84dfa-f31c-4ff6-a736-b8e406bb4338)
+
+
 Agora que entendemos como os computadores **organizam dados na memória** usando estruturas como listas, pilhas e árvores, surge uma nova questão:  
 **onde essas informações ficam guardadas de forma permanente**, para não desaparecer quando o computador é desligado?
 
@@ -98,6 +110,9 @@ Ela serve para **consultar, adicionar, alterar e remover informações** armazen
 ---
 
 ## 💡 O que é SQL?
+
+<img width="900" height="420" alt="Sql_data_base_with_logo" src="https://github.com/user-attachments/assets/2aebd53a-9d91-4feb-81af-98870a690cc5" />
+
 
 **SQL (Structured Query Language)** é uma linguagem usada para **criar, organizar e consultar bancos de dados relacionais**.  
 O nome significa literalmente *“Linguagem de Consulta Estruturada”*.
@@ -159,6 +174,9 @@ precisamos entender os **diferentes tipos de dados usados em SQL**.
 ---
 
 ## 🔹 1. Tipos de Dados em SQL
+
+![sql_data_types](https://github.com/user-attachments/assets/6abcd579-6990-4fc5-bb1d-b22317ea52c5)
+
 
 Os **tipos de dados** determinam o formato e o tipo de valores que podem ser armazenados em cada coluna de uma tabela.  
 Eles são fundamentais para o **desempenho** e **integridade** do banco de dados.
@@ -354,5 +372,6 @@ A todos os leitores que se dedicam a aprender e compartilhar conhecimento —
 porque ensinar e aprender são duas faces do mesmo saber. 💡
 
 ---
+![obrigado-obrigado-em-portugues-word-cloud-background-todas-as-linguas-multilingue-para-educacao-ou-dia-de-acao-de-gracas-700-104211145](https://github.com/user-attachments/assets/40e37007-6e80-46eb-9453-efcbb22cd74c)
 
 
