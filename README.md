@@ -357,16 +357,6 @@ Graduando em **Análise e Desenvolvimento de Sistemas** pela **Faculdade SENAC**
 
 ---
 
-### 💼 **Projeto**
-**Artigo:** *Introdução à Linguagem SQL*
-
----
-
-### 📅 **Data**
-**08 de Outubro de 2025**
-
----
-
 ### 🧠 **Agradecimento Especial**
 A todos os leitores que se dedicam a aprender e compartilhar conhecimento —  
 porque ensinar e aprender são duas faces do mesmo saber. 💡
